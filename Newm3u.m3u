@@ -1,7 +1,10 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="marceltheshell2021" tvg-name="Marcel the Shell with Shoes On (2021)" tvg-type="movie" group-title="Movies",Marcel the Shell with Shoes On (2021)
-https://www.dropbox.com/scl/fi/2lmkbnq8f8v2rq3ox0w6h/Marcel-the-Shell-with-Shoes-On-2021-BDRip-720p.mkv?rlkey=a28hs2mjp96f2o92i22jx592b&dl=1
+http://localhost:8096/Items/36c4cd52cfb764cd773de7dae1afe9b9/Download?api_key=1233012ee79849d18e1a85d02079ee82
+
+#EXTINF:-1 tvg-id="pitchperfect2012" tvg-name="Pitch Perfect (2012)" tvg-type="movie" group-title="Movies",Pitch Perfect (2012)
+http://localhost:8096/Items/e4493c589eab75fc71364c22526ad495/Download?api_key=1233012ee79849d18e1a85d02079ee82
 
 #EXTINF:-1 tvg-id="phoenixnights" tvg-name="Phoenix Nights" tvg-type="series" group-title="TV Shows/Phoenix Nights" tvg-season="1" tvg-episode="1",Phoenix Nights S01E01
 https://www.dropbox.com/scl/fi/bvjgm43i7dolh42g43ipq/Series-1-Episode-1.mp4?rlkey=qv7ihtbn7tvfmzqfl7hwiqgnc&dl=1
